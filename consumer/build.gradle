@@ -1,0 +1,15 @@
+plugins {
+    id("java")
+    id("org.example.slack")
+}
+
+
+repositories {
+    mavenCentral()
+}
+
+slack {
+    token.set("my-token")
+    channel.set("#test-channel")
+    message.set("Hello from consumer via composite build!")
+}
